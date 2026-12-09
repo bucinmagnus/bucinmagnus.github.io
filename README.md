@@ -1,0 +1,2 @@
+# bucinmagnus.github.io
+Nothing
